@@ -49,3 +49,23 @@ Para garantizar la calidad de la implementación hemos llegado a un acuerdo, don
 - El código cumple con los estándares de calidad establecidos.
 
 Esto no es un contrato que ha de cumplirse siempre hasta la entrega del proyecto, sino que se debe de ir revisando los requisitos del DONE casi por cada Sprint que se entregue.
+
+## Resolución de Contacto
+Resolver conflictos en el inicio de un proyecto es crucial para garantizar un equipo eficiente y establecer una base solida. Por ello que vamos a exponer varios puntos que consideramos necesario que deben de cumplirse.
+
+
+### Comunicación afectiva:
+	- Ser honesto entre los miembros del equipo, además de fomentar un ambiente de trabajo adecuado, donde los miembros se sientan queridos y con capacidad de expresar sus sentimientos ante cualquier problema.
+
+### Definir procesos y reglas:
+
+	- Establece procesos claros para la toma de decisiones, el manejo de cambios en el proyecto y la resolución de problemas. Define reglas de funcionamiento para evitar malentendidos y conflictos innecesarios.
+
+
+### Empatía y colaboración:
+
+	- Fomenta un ambiente de trabajo en equipo donde se valore la empatía y la colaboración. Ayuda a los integrantes del equipo a comprender las perspectivas y necesidades de los demás, y anímalos a trabajar juntos para alcanzar soluciones que beneficien a todos.
+
+### Resolución de conflictos temprana:
+
+	- Notificar y aborda los conflictos antes de que se intensifiquen. Anima a los miembros del equipo a discutir sus desacuerdos de manera respetuosa y a buscar soluciones juntos.
