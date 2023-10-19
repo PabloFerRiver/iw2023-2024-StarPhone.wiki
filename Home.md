@@ -50,7 +50,7 @@ Para garantizar la calidad de la implementación hemos llegado a un acuerdo, don
 
 Esto no es un contrato que ha de cumplirse siempre hasta la entrega del proyecto, sino que se debe de ir revisando los requisitos del DONE casi por cada Sprint que se entregue.
 
-## Resolución de Contacto
+## Resolución de Conflicto
 Resolver conflictos en el inicio de un proyecto es crucial para garantizar un equipo eficiente y establecer una base solida. Por ello que vamos a exponer varios puntos que consideramos necesario que deben de cumplirse.
 
 
