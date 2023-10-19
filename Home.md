@@ -10,7 +10,7 @@
 A continuación
 
 ### Herramientas de gestión y documentación
-Para documentar el proyecto vamos a hacer uso del propio apartado "Wiki" de GitHub, junto a los "Milestone", "Issues" y "projects" con los que iremos formando conforme avance el proyecto el Roadmap
+Para documentar el proyecto vamos a hacer uso del propio apartado "Wiki" de GitHub, junto a los "Milestone", "Issues" y "projects" con los que iremos formando conforme avance el proyecto el Roadmap.
 
 ### Herramientas de comunicación
 
@@ -26,9 +26,9 @@ Para la programación vamos a utilizar el IDE "Visual Studio Code" junto con las
 
 ## Roles
 
-- Pablo Fernández Rivera: Scrum Master, Product Owner, Analista, Diseñador de interfaz de usuario y Tester
-- Martín Nieto Pinteño: Scrum Master, Programador, Administrador de sistemas y Tester
-- Carlos Beltrán Romero: Scrum Master, Programador, Administrador de sistemas y Arquitecto software 
+- Pablo Fernández Rivera: Scrum Master, Product Owner, Analista, Diseñador de interfaz de usuario y Tester.
+- Martín Nieto Pinteño: Scrum Master, Programador, Administrador de sistemas y Tester.
+- Carlos Beltrán Romero: Scrum Master, Programador, Administrador de sistemas y Arquitecto software.
 
 ## Reuniones
 
@@ -42,10 +42,10 @@ Al tratarse de un proyecto basado en la técnica SCRUM, vamos a tener entregas q
 
 Para garantizar la calidad de la implementación hemos llegado a un acuerdo, donde hemos definido una serie de requisitos para determinarlo.
 
-- Una revisión de código exhaustiva
-- Pruebas de funcionamiento correcto del código
-- Documentación necesaria en la Wiki
-- El código esta documentado
-- El código cumple con los estándares de calidad establecidos
+- Una revisión de código exhaustiva.
+- Pruebas de funcionamiento correcto del código.
+- Documentación necesaria en la Wiki.
+- El código esta documentado.
+- El código cumple con los estándares de calidad establecidos.
 
-Esto no es un contrato que ha de cumplirse siempre hasta la entrega del proyecto, sino que se debe de ir revisando los requisitos del DONE casi por cada Sprint que se entregue
+Esto no es un contrato que ha de cumplirse siempre hasta la entrega del proyecto, sino que se debe de ir revisando los requisitos del DONE casi por cada Sprint que se entregue.
