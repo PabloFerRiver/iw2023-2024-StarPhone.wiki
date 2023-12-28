@@ -71,6 +71,21 @@ Para identificar, abordar y resolver los desacuerdos o conflictos que surjan en 
 
 ## Análisis del sistema
 
+### Diagrama de casos de uso
+A continuación se expondrán los principales casos de uso de la aplicación
+![Gestión Registro](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/139f16dd-d1c8-4ec9-a4e8-b6145453ed2c)
+
+![Gestión Empleado](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/01df62bd-a48a-4594-94fd-4ec186672396)
+
+![Gestionar Usuario](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/c353d822-f7d9-461a-8ce8-dc55327f0f99)
+
+
+
+### Modelo conceptual
+
+### Modelo interfaz de usuario y navegación
+https://www.figma.com/file/5XjJ19deVzSvtOFQ64Zmyr/Untitled?type=design&node-id=0%3A1&mode=design&t=ZBCKKvVZT6mk0IgC-1
+
 ## Diseño y construcción del sistema
 A continuación se mostrarán los distintos diagramas correspondiente al proyecto.
 ### Diagrama C4 Contexto
@@ -82,6 +97,11 @@ A continuación se mostrarán los distintos diagramas correspondiente al proyect
 ![C4_Componente](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/3e79b81d-244f-4d94-aae9-673d9b5a0d68)
 
 ### Diagrama de clases UML
+Diagrama de clases de la base de datos del proyecto
+![Base de Datos](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/a6bfdc70-89bf-4646-be4b-9979b14d5e8d)
+
+
+
 
 ## Pruebas del sistema
 
