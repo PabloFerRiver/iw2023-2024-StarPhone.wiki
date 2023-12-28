@@ -84,8 +84,7 @@ A continuación se expondrán los principales casos de uso de la aplicación
 ### Modelo conceptual
 
 ### Modelo interfaz de usuario y navegación
-https://www.figma.com/file/5XjJ19deVzSvtOFQ64Zmyr/Untitled?type=design&node-id=0%3A1&mode=design&t=ZBCKKvVZT6mk0IgC-1
-
+https://www.figma.com/community/file/1322262664720339687/starphone
 ## Diseño y construcción del sistema
 A continuación se mostrarán los distintos diagramas correspondiente al proyecto.
 ### Diagrama C4 Contexto
