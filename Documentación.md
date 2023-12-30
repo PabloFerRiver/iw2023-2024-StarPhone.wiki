@@ -82,6 +82,8 @@ A continuación se expondrán los principales casos de uso de la aplicación
 
 
 ### Modelo conceptual
+![Modelo Conceptual](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/2cf1e904-2f35-4b7c-87af-c7f7cbf5a6b2)
+
 
 ### Modelo interfaz de usuario y navegación
 https://www.figma.com/community/file/1322262664720339687/starphone
