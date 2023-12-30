@@ -49,7 +49,7 @@ Vamos a tener una reunión semanal, además del trabajo en las clases de prácti
 
 ###  Roadmap
 
-Al tratarse de un proyecto basado en la técnica SCRUM, vamos a tener una entrega general cada tres o cuatro semanas. Con el fin de tener una retroalimentación del proyecto, para que de tiempo a implementar mejoras y nuevos apartados que se propongan en la reuniones semanales con el equipo. Vamos a empezar desde lo mas sencillo como es identificando usuarios y funcionalidades como el registro o incluso como almacenar los datos básicos en la BD. Hasta la unión de varias funcionalidades que tras varias semanas trabajando en ella, se vean reflejadas en la aplicación.
+Al tratarse de un proyecto basado en la técnica SCRUM, vamos a tener una entrega general cada tres o cuatro semanas. Con el fin de tener una retroalimentación del proyecto, para que de tiempo a implementar mejoras y nuevos apartados que se propongan en la reuniones semanales con el equipo. Vamos a empezar desde lo mas sencillo como es identificando usuarios y funcionalidades como el registro o incluso como almacenar los datos básicos en la BD. Hasta la unión de varias funcionalidades que tras varias semanas trabajando en ella, se vean reflejadas en la aplicación. Todo esto va a ser tratado en los issues y milestone que nos proporciona GitHub.
 
 ###  DONE
 
