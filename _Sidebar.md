@@ -1,8 +1,4 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# Menú
+* [Documentación][Documentación]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[Documentación]: https://github.com/iw2023-2024-StarPhone/wiki/Documentavión
