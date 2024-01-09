@@ -103,8 +103,9 @@ A continuación se mostrarán los distintos diagramas correspondiente al proyect
 ![C4_Componente](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/3e79b81d-244f-4d94-aae9-673d9b5a0d68)
 
 ### Diagrama de clases UML
-Diagrama de clases de la base de datos del proyecto
-![Base de Datos](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/a6bfdc70-89bf-4646-be4b-9979b14d5e8d)
+Diagrama de clases de la base de datos del proyecto.
+![DiagramaUML](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/b95d634d-6a21-47a7-84b7-b300b9a42b58)
+
 
 
 ## Pruebas del sistema
