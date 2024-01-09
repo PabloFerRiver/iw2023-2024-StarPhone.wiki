@@ -35,13 +35,13 @@ Para realizar todos los diseños requeridos por el proyecto como los mockups, di
 
 ### Herramienta de desarrollo
 
-Para la programación vamos a utilizar el IDE "Visual Studio Code" junto con las extensiones requeridas para el proyecto. Además utilizaremos PhpMyAdmin de apoyo a la base de datos.
+Para la programación vamos a utilizar el IDE "Visual Studio Code" e "IntelliJ" junto con las extensiones requeridas para el proyecto. Además utilizaremos PhpMyAdmin de apoyo a la base de datos.
 
 ### Roles
 
-- Pablo Fernández Rivera: Scrum Master, Product Owner, Analista, Diseñador de interfaz de usuario y Tester
-- Martín Nieto Pinteño: Scrum Master, Programador, Administrador de sistemas y Tester
-- Carlos Beltrán Romero: Scrum Master, Programador, Administrador de sistemas y Arquitecto software 
+- Pablo Fernández Rivera: Scrum Master, Product Owner, Analista, Diseñador de interfaz de usuario, Arquitecto de sistema y tester.
+- Martín Nieto Pinteño: Scrum Master, Programador, Administrador de sistemas y tester.
+- Carlos Beltrán Romero: Scrum Master, Programador, Administrador de sistemas y tester.
 
 ###  Reuniones
 
@@ -86,12 +86,15 @@ A continuación se expondrán los principales casos de uso de la aplicación
 ![Modelo Conceptual](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/240fef0d-1cce-4654-a8fb-755d81ad4aa4)
 
 
-### Modelo interfaz de usuario y navegación
+### Modelo interfaz de usuario
 https://www.figma.com/community/file/1322262664720339687/starphone
+
 ## Diseño y construcción del sistema
 A continuación se mostrarán los distintos diagramas correspondiente al proyecto.
+
 ### Diagrama C4 Contexto
 ![C4_Contexto](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/92f7b803-8b79-4ef0-9126-0d07003b75fd)
+
 ### Diagrama C4 Contenedores
 ![C4_Contenedore](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/7ee461ca-c43a-4dcb-803b-e875c6b95a68)
 
@@ -103,9 +106,15 @@ Diagrama de clases de la base de datos del proyecto
 ![Base de Datos](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/a6bfdc70-89bf-4646-be4b-9979b14d5e8d)
 
 
-
-
 ## Pruebas del sistema
+
+### Análisis estático del código
+Para este criterio hemos hecho uso de SonarCloud, para poder acceder al proyecto debes de crearte una cuenta. 
+[Proyecto SonarCloud](https://sonarcloud.io/organizations/mnpx01)
+[StarPhonePackage](https://sonarcloud.io/project/overview?id=mnpx01_iw2023-2024-StarPhone)" 
+
+![SonarCloud](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/a6bfdc70-89bf-4646-be4b-9979b14d5e8d)
+
 
 ## Despliegue y operaciones del sistema
 
