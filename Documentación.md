@@ -110,12 +110,35 @@ Diagrama de clases de la base de datos del proyecto
 
 ### Análisis estático del código
 Para este criterio hemos hecho uso de SonarCloud, para poder acceder al proyecto debes de crearte una cuenta. 
-[Proyecto SonarCloud](https://sonarcloud.io/organizations/mnpx01)
-[StarPhonePackage](https://sonarcloud.io/project/overview?id=mnpx01_iw2023-2024-StarPhone)" 
+[SonarCloud-StarPhonePackage](https://sonarcloud.io/project/overview?id=mnpx01_iw2023-2024-StarPhone)" 
+
+### Auditoría web
+En este apartado hemos hecho uso de la herramienta automatizada de código abierto LightHouse para medir la calidad de las páginas web. Se puede ejecutar en cualquier página web, pública o que requiera autenticación. 
+
+*Informe del LightHouse*
 
 
 
 ## Despliegue y operaciones del sistema
+
+### Sistema Disponible Online
+Hemos hecho uso de la plataforma proporcionada AWS para el despliegue, a continuación mostraré una imagen del centro de mando de AWS y otra del despliegue correctamente en el servidor.
+
+![Centro de mandos AWS]()
+![Despliegue]()
+
+### Diagrama de Arquitectura Física
+Nuestro diagrama de la arquitectura física es el siguiente.
+
+![Diagrama Arquitectura Física](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/cdc72777-4d69-461d-90e1-6c151a24ea83)
+
+
+### Integración/Entrega/Despliegue Continuo
+Hemos utilizado GitHub Actions con un Pipeline personalizado para automatizar estas acciones.
+Este Pipeline realiza las funciones principales como enviar el proyecto a SonarCloud, crear el package, subir el proyecto a AWS etc...
+
+![Correcto funcionamiento Pipeline](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/ff316627-f17a-41fc-b91b-76203452aee9)
+
 
 # Objetivos
 
