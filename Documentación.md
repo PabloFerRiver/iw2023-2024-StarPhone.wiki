@@ -113,7 +113,6 @@ Para este criterio hemos hecho uso de SonarCloud, para poder acceder al proyecto
 [Proyecto SonarCloud](https://sonarcloud.io/organizations/mnpx01)
 [StarPhonePackage](https://sonarcloud.io/project/overview?id=mnpx01_iw2023-2024-StarPhone)" 
 
-![SonarCloud](https://github.com/mnpx01/iw2023-2024-StarPhone/assets/147834035/a6bfdc70-89bf-4646-be4b-9979b14d5e8d)
 
 
 ## Despliegue y operaciones del sistema
