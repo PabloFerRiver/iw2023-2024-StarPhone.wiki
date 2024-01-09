@@ -111,7 +111,7 @@ Diagrama de clases de la base de datos del proyecto
 
 ### Análisis estático del código
 Para este criterio hemos hecho uso de SonarCloud, para poder acceder al proyecto debes de crearte una cuenta. 
-[SonarCloud-StarPhonePackage](https://sonarcloud.io/project/overview?id=mnpx01_iw2023-2024-StarPhone)" 
+[SonarCloud](https://sonarcloud.io/project/overview?id=mnpx01_iw2023-2024-StarPhone)" 
 
 ### Auditoría web
 En este apartado hemos hecho uso de la herramienta automatizada de código abierto LightHouse para medir la calidad de las páginas web. Se puede ejecutar en cualquier página web, pública o que requiera autenticación. 
@@ -125,8 +125,8 @@ En este apartado hemos hecho uso de la herramienta automatizada de código abier
 ### Sistema Disponible Online
 Hemos hecho uso de la plataforma proporcionada AWS para el despliegue, a continuación mostraré una imagen del centro de mando de AWS y otra del despliegue correctamente en el servidor.
 
-![Centro de mandos AWS]()
-![Despliegue]()
+![Centro de mandos AWS](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/2e9e114c-cb78-48d8-b4ad-e0733faa97a6)
+![Despliegue(https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/73746e23-d096-4e27-9fc7-d18c020eb9cb)
 
 ### Diagrama de Arquitectura Física
 Nuestro diagrama de la arquitectura física es el siguiente.
