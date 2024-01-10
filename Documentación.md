@@ -137,11 +137,15 @@ Nuestro diagrama de la arquitectura física es el siguiente.
 
 ### Integración/Entrega/Despliegue Continuo
 Hemos utilizado GitHub Actions con un Pipeline personalizado para automatizar estas acciones.
-Este Pipeline realiza las funciones principales como enviar el proyecto a SonarCloud, crear el package, subir el proyecto a AWS etc...
+Este Pipeline realiza las funciones principales como enviar el proyecto a SonarCloud, crear el Package, subir el proyecto a AWS etc...
 
 ![Correcto funcionamiento Pipeline](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/ff316627-f17a-41fc-b91b-76203452aee9)
 
 
 # Objetivos
+Dentro de todos los objetivos del proyecto donde en la rúbrica de autoevaluación se indica donde están implementados, aquí exponemos la categoría "Otros" del 20% extra.
+## Otros
 
 # Tácticas
+Dentro de todas las tácticas del proyecto donde en la rúbrica de autoevaluación se indica donde están implementadas, aquí exponemos la categoría "Otros" del 20% extra.
+## Otros
