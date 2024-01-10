@@ -87,7 +87,7 @@ A continuación se expondrán los principales casos de uso de la aplicación
 
 ### Modelo interfaz de usuario
 Gracias a Figma hemos podido crear las interfaces de usuarios y los prototipos que posteriormente serán implementados en nuestro proyecto. Estos prototipos están sujetos a cambios conforme avance el proyecto.
-https://www.figma.com/community/file/1322262664720339687/starphone
+https://www.figma.com/file/5XjJ19deVzSvtOFQ64Zmyr/Untitled?type=design&node-id=0%3A1&mode=design&t=K2a9xlVm3dvqqXBy-1
 
 ## Diseño y construcción del sistema
 A continuación se mostrarán los distintos diagramas correspondiente al proyecto.
