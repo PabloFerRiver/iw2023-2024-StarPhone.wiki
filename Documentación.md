@@ -121,7 +121,9 @@ En este apartado hemos hecho uso de la herramienta automatizada de código abier
 
 *Informe del LightHouse*
 
+![ligthouse](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/ab8bcd16-4f9a-4ab2-878f-abd5be1dbd18)
 
+![ligthouse_2](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/12f5f900-3c92-46b6-8855-2d9e25641ca8)
 
 ## Despliegue y operaciones del sistema
 
