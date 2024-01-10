@@ -66,6 +66,9 @@ Esto no es un contrato que ha de cumplirse siempre hasta la entrega del proyecto
 ### Gestión de conflictos
 Para identificar, abordar y resolver los desacuerdos o conflictos que surjan en el proyecto, vamos a utilizar la técnica de la plantilla de pros y contras. Es decir, cada uno de nosotros estudia y propone pros y contras que serán añadidos siempre y cuando la mayoría estemos de acuerdo. Con el fin de obtener una tabla final y decidir su resolución. 
 
+## Otros
+Uso de Software externos para la comunicación y la gestión del proyecto como Discord.
+![Discord](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/9d040060-90cd-4dc7-9504-13cb25ca0285)
 
 # Proceso
 
@@ -140,10 +143,21 @@ Este Pipeline realiza las funciones principales como enviar el proyecto a SonarC
 
 ![Correcto funcionamiento Pipeline](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/ff316627-f17a-41fc-b91b-76203452aee9)
 
+## Otros
+Hemos hecho uso de otros Software externos como PageSpeed.
+![PageSpeed](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/25a940e5-76d4-46aa-996a-593e8ad02867)
+
 
 # Objetivos
 Dentro de todos los objetivos del proyecto donde en la rúbrica de autoevaluación se indica donde están implementados, aquí exponemos la categoría "Otros" del 20% extra.
 ## Otros
+- Hemos aplicado varías mejoras como el cambio de credenciales propio, donde cada usuario lo puede realizar un número ilimitado de veces.
+![Cambiar Credenciales](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/37e1e706-1dcd-47e3-8d0e-cf508e9cf9ac)
+
+- También hemos implementado la gestión de roles, tanto para asignarlos como quitarlos a cualquier usuario del sistema.
+
+![Gestión Roles](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/dd039e59-c6fb-4ccb-abc4-19d59f573977)
+
 
 # Tácticas
 Dentro de todas las tácticas del proyecto donde en la rúbrica de autoevaluación se indica donde están implementadas, aquí exponemos la categoría "Otros" del 20% extra.
