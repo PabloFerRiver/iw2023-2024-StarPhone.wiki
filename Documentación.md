@@ -164,3 +164,6 @@ Dentro de todos los objetivos del proyecto donde en la rúbrica de autoevaluaci�
 # Tácticas
 Dentro de todas las tácticas del proyecto donde en la rúbrica de autoevaluación se indica donde están implementadas, aquí exponemos la categoría "Otros" del 20% extra.
 ## Otros
+Hemos hecho uso del Software complementario para analizar nuestro repositorio llamado GitGuardian.
+![GitGuardian](https://github.com/PabloFerRiver/iw2023-2024-StarPhone/assets/147834035/f621ff02-79cb-42ad-918a-2864c1774d0f)
+
